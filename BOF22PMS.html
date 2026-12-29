@@ -44,12 +44,12 @@
 <section>
 <h2 id="bof22-pms">BOF:22 (BOF2026) PMS</h2>
 
-<h3 id="update"><strong><span style="font-size: 14pt;">UPDATE: 2026/12/07</span></strong></h3>
+<h3 id="update"><strong><span style="font-size: 14pt;">UPDATE: 2026/12/14</span></strong></h3>
 
 <p>
 BOF:22(BOF2026) PMS差分企画のポータル & 難易度表です。このページのURLは難易度表ツールに対応しており、シンボルとして【BOF22Plv】を使用しています。<br>
 <span style="font-size: 14pt;">
-<strong>Vol.1 パッケージを公開しました！ (23曲 45譜面) 　<a href="https://docs.google.com/spreadsheets/d/17olr4jPf5w_M01SFrUT4vfdkz0nfbdrLerUaTOHsY4s/edit?gid=1791696378#gid=1791696378&fvid=812812923" target="_blank">難易度査定</a> のご協力をお願いします。Vol.2 締切： 2027/01/31</strong>
+<strong>Vol.1 パッケージを公開しました！ (24曲 49譜面)* 　<a href="https://docs.google.com/spreadsheets/d/17olr4jPf5w_M01SFrUT4vfdkz0nfbdrLerUaTOHsY4s/edit?gid=1791696378#gid=1791696378&fvid=812812923" target="_blank">難易度査定</a> のご協力をお願いします。Vol.2 締切： 2027/01/31</strong>
 </span>
 </p>
 <br>
@@ -65,7 +65,9 @@ BOF:22(BOF2026) PMS差分企画のポータル & 難易度表です。このペ�
 
 
 <br>
-
+<p>
+<span style="font-size: 9pt;">* (2026/12/14) 集計上の扱いを見直し、Vol.1 の収録数を 23曲 45譜面 → 24曲 49譜面に訂正しました。配布パッケージの収録内容に変更はありません。</span>
+</p>
 
 <h2 id="download">Download</h2>
 
@@ -855,10 +857,10 @@ function makeBMSTable(info, mark, order) {
         $("<td width='8%'" + totalClassAttribute + ">" + getTotalDisplay(info[i], totalRate) + "</td>").appendTo(str);
 
         // memo
-        $("<td width='5%'>" + info[i].memo + "</td>").appendTo(str);
+        $("<td width='5.5%'>" + info[i].memo + "</td>").appendTo(str);
 
         // コメント
-        $("<td width='10%'>" + info[i].comment + "</td>").appendTo(str);
+        $("<td width='9.5%'>" + info[i].comment + "</td>").appendTo(str);
 
         str.appendTo(obj);
         count++;
